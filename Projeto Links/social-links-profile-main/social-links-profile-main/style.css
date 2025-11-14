@@ -1,0 +1,79 @@
+body {
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+.main-content {
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 0.625rem;
+    height: 37.5rem;
+    width: 25rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+h2 {
+    color:hsl(0, 0%, 100%);
+    text-align: center;
+    
+}
+
+b {
+    color: hsl(75, 94%, 57%);
+    text-align: center;
+}
+
+p {
+    color: hsl(0, 0%, 100%);
+    text-align: center;
+}
+
+a {
+    padding: 0.625rem;
+    border-radius: 0.3125rem;
+    border: none;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+}
+
+a:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 20%);
+}
+
+img {
+    border-radius: 100%;
+    width: 100px;
+    text-align: center;
+}
+
+@media (max-width: 375px) {
+    .main-content {
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 0.625rem;
+    height: 37.5rem;
+    width: 20rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+}
